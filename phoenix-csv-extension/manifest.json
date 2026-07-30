@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Phoenix Contribution CSV",
+  "version": "1.0.0",
+  "description": "Export a date range of your Phoenix HR monthly contributions as contribution_data.csv for the report generator script.",
+  "content_scripts": [
+    {
+      "matches": ["https://hr.phoenixedu.com.bd/*"],
+      "js": ["phoenix-csv.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

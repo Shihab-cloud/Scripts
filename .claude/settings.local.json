@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Asus/AppData/Local/Temp/claude/D--Scripts-Made-for-Pass-Times/ed5674dc-312e-4243-88f5-2846bb440ac9/scratchpad/docx_work/**)",
+      "Bash(python /c/Users/Asus/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/c3db7d73-44ca-4999-b716-5c642e722b79/c4b89707-5bf9-48e5-8be9-a70ee6a65692/skills/docx/scripts/merge_runs.py unpacked/)",
+      "Bash(command -v soffice pdftoppm)",
+      "Bash(python \"/d/Scripts Made for Pass Times/phoenix_contribution_report.py\" --data june_test.csv --month \"June 2026\" --out june_regen.docx)",
+      "Bash(python \"/d/Scripts Made for Pass Times/phoenix_contribution_report.py\" --data \"/d/Scripts Made for Pass Times/contribution_data.csv\" --out july_test.docx)",
+      "Bash(python /c/Users/Asus/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/c3db7d73-44ca-4999-b716-5c642e722b79/c4b89707-5bf9-48e5-8be9-a70ee6a65692/skills/docx/scripts/office/validate.py june_regen.docx --original original.docx)",
+      "Bash(python /c/Users/Asus/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/c3db7d73-44ca-4999-b716-5c642e722b79/c4b89707-5bf9-48e5-8be9-a70ee6a65692/skills/docx/scripts/office/validate.py july_test.docx --original original.docx)",
+      "Bash(export PYTHONIOENCODING=utf-8)",
+      "Bash(python __TRACKED_VAR__/scripts/office/soffice.py --headless --convert-to pdf june_regen.docx)",
+      "PowerShell($word = $null; try { $word = New-Object -ComObject Word.Application; Write-Output \"WORD COM OK\"; $word.Quit\\(\\) } catch { Write-Output \"NO WORD COM: $\\($_.Exception.Message\\)\" }; Get-ChildItem \"C:\\\\Program Files\\\\LibreOffice\\\\program\\\\soffice.exe\",\"C:\\\\Program Files \\(x86\\)\\\\LibreOffice\\\\program\\\\soffice.exe\" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName)",
+      "PowerShell($dir = \"C:\\\\Users\\\\Asus\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Scripts-Made-for-Pass-Times\\\\ed5674dc-312e-4243-88f5-2846bb440ac9\\\\scratchpad\\\\docx_work\"; $word = New-Object -ComObject Word.Application; $word.Visible = $false; $word.DisplayAlerts = 0; foreach \\($f in @\\(\"original\",\"june_regen\",\"july_test\"\\)\\) { $doc = $word.Documents.Open\\(\"$dir\\\\$f.docx\", $false, $true\\); $doc.ExportAsFixedFormat\\(\"$dir\\\\$f.pdf\", 17\\); $doc.Close\\($false\\); Write-Output \"exported $f.pdf\" }; $word.Quit\\(\\); [System.Runtime.Interopservices.Marshal]::ReleaseComObject\\($word\\) | Out-Null)",
+      "PowerShell($dir = \"C:\\\\Users\\\\Asus\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Scripts-Made-for-Pass-Times\\\\ed5674dc-312e-4243-88f5-2846bb440ac9\\\\scratchpad\\\\docx_work\"; $word = New-Object -ComObject Word.Application; $word.Visible = $false; $word.DisplayAlerts = 0; foreach \\($f in @\\(\"june_regen\",\"july_test\"\\)\\) { $doc = $word.Documents.Open\\(\"$dir\\\\$f.docx\", $false, $true\\); $doc.ExportAsFixedFormat\\(\"$dir\\\\$f.pdf\", 17\\); $doc.Close\\($false\\); Write-Output \"exported $f.pdf\" }; $word.Quit\\(\\); [System.Runtime.Interopservices.Marshal]::ReleaseComObject\\($word\\) | Out-Null)",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "mcp__claude-in-chrome__browser_batch",
+      "mcp__claude-in-chrome__computer",
+      "mcp__claude-in-chrome__javascript_tool",
+      "Bash(cd \"/c/Users/Asus/AppData/Local/Temp/claude/D--Scripts-Made-for-Pass-Times/ed5674dc-312e-4243-88f5-2846bb440ac9/scratchpad/docx_work\")",
+      "Bash(python \"/d/Scripts Made for Pass Times/phoenix_contribution_report.py\" --data june_test.csv --month \"June 2026\" --out june_regen2.docx)",
+      "Bash(python /c/Users/Asus/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/c3db7d73-44ca-4999-b716-5c642e722b79/c4b89707-5bf9-48e5-8be9-a70ee6a65692/skills/docx/scripts/office/validate.py june_regen2.docx --original original.docx)",
+      "Bash(python -c ' *)",
+      "Bash(python -)",
+      "PowerShell($dir = \"C:\\\\Users\\\\Asus\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Scripts-Made-for-Pass-Times\\\\ed5674dc-312e-4243-88f5-2846bb440ac9\\\\scratchpad\\\\docx_work\"; $word = New-Object -ComObject Word.Application; $word.Visible = $false; $word.DisplayAlerts = 0; $doc = $word.Documents.Open\\(\"$dir\\\\june_regen2.docx\", $false, $true\\); $doc.ExportAsFixedFormat\\(\"$dir\\\\june_regen2.pdf\", 17\\); $doc.Close\\($false\\); $word.Quit\\(\\); [System.Runtime.Interopservices.Marshal]::ReleaseComObject\\($word\\) | Out-Null; Write-Output \"exported\")",
+      "Bash(cp \"/c/Users/Asus/Downloads/contribution_data.csv\" real_export.csv)",
+      "Bash(python \"/d/Scripts Made for Pass Times/phoenix_contribution_report.py\" --data real_export.csv --out real_smoke.docx)",
+      "Bash(cp \"/c/Users/Asus/Downloads/contribution_data.csv\" \"/d/Scripts Made for Pass Times/contribution_data.csv\")"
+    ]
+  }
+}
